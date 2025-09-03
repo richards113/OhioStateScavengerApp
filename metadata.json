@@ -1,0 +1,7 @@
+{
+  "name": "OSU AR Scavenger Hunt",
+  "description": "An augmented reality scavenger hunt across The Ohio State University campus. Solve riddles, find landmarks, and use your camera to scan them and unlock the next clue, powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
